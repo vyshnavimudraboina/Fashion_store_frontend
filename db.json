@@ -1,0 +1,347 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Black Sleeveless Evening Gown",
+      "brand": "Zara",
+      "category": "Women",
+      "type": "Party Dress",
+      "price": 2499,
+      "originalPrice": 3999,
+      "image": "https://images.unsplash.com/photo-1566174053879-31528523f8ae?auto=format&fit=crop&w=800&q=80",
+      "description": "An elegant black sleeveless evening gown crafted from premium satin-blend fabric.",
+      "rating": 4.8,
+      "reviewsCount": 142,
+      "stock": 12,
+      "color": "Black",
+      "size": "M",
+      "badge": "Trending"
+    },
+    {
+      "id": 2,
+      "name": "Blush Pink Summer Sundress",
+      "brand": "H&M",
+      "category": "Women",
+      "type": "Sleeveless Dress",
+      "price": 1899,
+      "originalPrice": 2799,
+      "image": "https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?auto=format&fit=crop&w=800&q=80",
+      "description": "A breezy and feminine pink sundress designed with breathable organic cotton.",
+      "rating": 4.7,
+      "reviewsCount": 98,
+      "stock": 15,
+      "color": "Pink",
+      "size": "S",
+      "badge": "Hot Deal"
+    },
+    {
+      "id": 3,
+      "name": "Crisp White Casual Crop Top",
+      "brand": "Zara",
+      "category": "Women",
+      "type": "Crop Top",
+      "price": 999,
+      "originalPrice": 1499,
+      "image": "https://images.unsplash.com/photo-1551163943-3f6a855d1153?auto=format&fit=crop&w=800&q=80",
+      "description": "Chic white ribbed crop top with a flattering square neckline.",
+      "rating": 4.6,
+      "reviewsCount": 84,
+      "stock": 20,
+      "color": "White",
+      "size": "M",
+      "badge": "Best Seller"
+    },
+    {
+      "id": 5,
+      "name": "Vintage High-Waist Skinny Jeans",
+      "brand": "Levi's",
+      "category": "Women",
+      "type": "Jeans",
+      "price": 2199,
+      "originalPrice": 3299,
+      "image": "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=800&q=80",
+      "description": "Authentic high-rise stretch denim from Levi's that shapes and contours seamlessly.",
+      "rating": 4.9,
+      "reviewsCount": 210,
+      "stock": 18,
+      "color": "Denim Blue",
+      "size": "30",
+      "badge": "Popular"
+    },
+    {
+      "id": 29,
+      "name": "Tailored Royal Navy Blazer",
+      "brand": "Raymond",
+      "category": "Men",
+      "type": "Blazer",
+      "price": 5999,
+      "originalPrice": 8999,
+      "image": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=800&q=80",
+      "description": "Expertly tailored formal navy blazer crafted from fine Italian wool blend.",
+      "rating": 4.9,
+      "reviewsCount": 189,
+      "stock": 9,
+      "color": "Navy Blue",
+      "size": "L",
+      "badge": "Premium"
+    },
+    {
+      "id": 35,
+      "name": "Minimalist Crew Neck T-Shirt",
+      "brand": "Puma",
+      "category": "Men",
+      "type": "T-Shirt",
+      "price": 999,
+      "originalPrice": 1499,
+      "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=800&q=80",
+      "description": "Crafted from 100% bio-washed combed cotton for maximum breathability.",
+      "rating": 4.5,
+      "reviewsCount": 142,
+      "stock": 25,
+      "color": "White",
+      "size": "L",
+      "badge": "Essential"
+    },
+    {
+      "id": 11,
+      "name": "Monogram Saffiano Leather Handbag",
+      "brand": "Michael Kors",
+      "category": "Accessories",
+      "type": "Handbag",
+      "price": 4999,
+      "originalPrice": 7999,
+      "image": "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=800&q=80",
+      "description": "Luxurious tote handbag crafted with scratch-resistant Saffiano leather.",
+      "rating": 4.9,
+      "reviewsCount": 240,
+      "stock": 6,
+      "color": "Cognac Brown",
+      "size": "Standard",
+      "badge": "Bestseller"
+    },
+    {
+      "id": 13,
+      "name": "18K Gold Plated Heritage Necklace",
+      "brand": "Tanishq",
+      "category": "Accessories",
+      "type": "Chain",
+      "price": 5999,
+      "originalPrice": 8499,
+      "image": "https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=800&q=80",
+      "description": "Stunning 18K yellow gold layered statement chain featuring handcrafted geometric motifs.",
+      "rating": 4.9,
+      "reviewsCount": 175,
+      "stock": 6,
+      "color": "Yellow Gold",
+      "size": "Standard",
+      "badge": "Trending"
+    },
+    {
+      "id": 15,
+      "name": "Rose Gold Chronograph Watch",
+      "brand": "Titan",
+      "category": "Accessories",
+      "type": "Watch",
+      "price": 3999,
+      "originalPrice": 6299,
+      "image": "https://images.unsplash.com/photo-1524592094714-0f0654e20314?auto=format&fit=crop&w=800&q=80",
+      "description": "Exquisite rose gold mesh strap timepiece boasting a mother-of-pearl dial.",
+      "rating": 4.8,
+      "reviewsCount": 204,
+      "stock": 7,
+      "color": "Rose Gold",
+      "size": "Standard",
+      "badge": "Top Rated"
+    },
+    {
+      "id": 30,
+      "name": "Air Cushion Low-Top White Sneakers",
+      "brand": "Nike",
+      "category": "Footwear",
+      "type": "Sneakers",
+      "price": 3499,
+      "originalPrice": 4999,
+      "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80",
+      "description": "Clean retro-inspired low-cut sneakers equipped with ultra-responsive air foam soles.",
+      "rating": 4.8,
+      "reviewsCount": 310,
+      "stock": 15,
+      "color": "White / Red",
+      "size": "9",
+      "badge": "Trending"
+    },
+    {
+      "id": 25,
+      "name": "Italian Leather Designer Handbag",
+      "brand": "Gucci",
+      "category": "Bags",
+      "type": "Handbag",
+      "price": 5999,
+      "originalPrice": 8999,
+      "image": "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=800&q=80",
+      "description": "Artisanal full-grain leather handbag featuring a structured top handle and velvet lining.",
+      "rating": 4.9,
+      "reviewsCount": 180,
+      "stock": 5,
+      "color": "Cognac Tan",
+      "size": "Medium",
+      "badge": "Luxury"
+    },
+    {
+      "name": "Floral Summer Dress",
+      "brand": "Biba",
+      "image": "https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?auto=format&fit=crop&w=800&q=80",
+      "description": "A light floral summer dress for casual everyday wear.",
+      "price": 1399,
+      "category": "Women",
+      "type": "Dress",
+      "rating": 4.5,
+      "stock": 20,
+      "color": "Pink",
+      "size": "S, M, L, XL",
+      "id": 36,
+      "originalPrice": 1999,
+      "reviewsCount": 34,
+      "badge": "New"
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "Women",
+      "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "id": 2,
+      "name": "Men",
+      "image": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "id": 3,
+      "name": "Accessories",
+      "image": "https://images.unsplash.com/photo-1524592094714-0f0654e20314?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "id": 4,
+      "name": "Footwear",
+      "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "id": 5,
+      "name": "Bags",
+      "image": "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "id": 6,
+      "name": "Kids",
+      "image": "https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?auto=format&fit=crop&w=600&q=80"
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "FS-470614-920",
+      "orderDate": "14 Dec 2026, 10:11 pm",
+      "estimatedDelivery": "Fri, 18 Dec, 2026",
+      "items": [
+        {
+          "id": 1,
+          "name": "Black Sleeveless Evening Gown",
+          "brand": "Zara",
+          "category": "Women",
+          "type": "Party Dress",
+          "price": 2499,
+          "originalPrice": 3999,
+          "image": "https://images.unsplash.com/photo-1566174053879-31528523f8ae?auto=format&fit=crop&w=800&q=80",
+          "description": "An elegant black sleeveless evening gown crafted from premium satin-blend fabric.",
+          "rating": 4.8,
+          "reviewsCount": 142,
+          "stock": 12,
+          "color": "Black",
+          "size": "M",
+          "badge": "Trending",
+          "quantity": 1
+        }
+      ],
+      "shippingAddress": {
+        "fullName": "Mudraboyinakranthi@gmail.com",
+        "phone": "7894512378",
+        "street": "khb",
+        "city": "uh",
+        "state": "ou",
+        "pincode": "123457"
+      },
+      "paymentMethod": "UPI (PHONEPE)",
+      "subtotal": 2499,
+      "shipping": 0,
+      "totalAmount": 2499,
+      "status": "Confirmed",
+      "userEmail": "user@fashion.com",
+      "id": 1
+    }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "name": "Store Admin",
+      "email": "admin@fashion.com",
+      "password": "admin123",
+      "role": "admin"
+    },
+    {
+      "id": 2,
+      "name": "Fashion Customer",
+      "email": "user@fashion.com",
+      "password": "user123",
+      "role": "user"
+    }
+  ],
+  "carts": [
+    {
+      "userEmail": "user@fashion.com",
+      "productId": 1,
+      "product": {
+        "id": 1,
+        "name": "Black Sleeveless Evening Gown",
+        "brand": "Zara",
+        "category": "Women",
+        "type": "Party Dress",
+        "price": 2499,
+        "originalPrice": 3999,
+        "image": "https://images.unsplash.com/photo-1566174053879-31528523f8ae?auto=format&fit=crop&w=800&q=80",
+        "description": "An elegant black sleeveless evening gown crafted from premium satin-blend fabric.",
+        "rating": 4.8,
+        "reviewsCount": 142,
+        "stock": 12,
+        "color": "Black",
+        "size": "M",
+        "badge": "Trending"
+      },
+      "quantity": 1,
+      "id": 1
+    }
+  ],
+  "wishlists": [
+    {
+      "userEmail": "guest-6c6d88a6-de97-4cd3-9102-5560020cf018",
+      "productId": 2,
+      "product": {
+        "id": 2,
+        "name": "Blush Pink Summer Sundress",
+        "brand": "H&M",
+        "category": "Women",
+        "type": "Sleeveless Dress",
+        "price": 1899,
+        "originalPrice": 2799,
+        "image": "https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?auto=format&fit=crop&w=800&q=80",
+        "description": "A breezy and feminine pink sundress designed with breathable organic cotton.",
+        "rating": 4.7,
+        "reviewsCount": 98,
+        "stock": 15,
+        "color": "Pink",
+        "size": "S",
+        "badge": "Hot Deal"
+      },
+      "id": 1
+    }
+  ]
+}
